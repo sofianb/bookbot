@@ -13,5 +13,15 @@ def get_num_chars(text):
             text_dict[lowered] = 1
         else:
             text_dict[lowered] += 1
-            
+
     return text_dict
+
+def sort_on(book_dict):
+    return book_dict["num"]
+
+def get_sorted_list(num_chars):
+    sorted_list = []
+    for c in num_chars:
+        sorted_list.append({"char": c, "num": num_chars[c]})
+    sorted_list.sort(reverse=True, key=sort_on)
+    return sorted_list
