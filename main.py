@@ -1,13 +1,9 @@
+from stats import get_num_words
+
 def get_book_text(filepath):
     with open(filepath) as f:
         book_contents = f.read()
     return book_contents
-
-def get_num_words(text):
-    num_words = 0
-    for t in text.split():
-        num_words += 1
-    return num_words
 
 def main():
     book_path = "books/frankenstein.txt"
